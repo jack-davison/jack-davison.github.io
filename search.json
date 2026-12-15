@@ -1,33 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Jack Davison",
-    "section": "",
-    "text": "Jack Davison\n\n\nData specialist, open-source developer and technical educator.\n\n\nSenior Data Analyst & Consultant at WSP. PhD, University of York.\n\n\nGet in touch about data, R development or training.\n\n\nGitHub LinkedIn Bluesky\nAll-time downloads from Posit’s CRAN mirror since 2012, as of December 2026. Other mirrors aren’t counted, so real totals are higher."
-  },
-  {
-    "objectID": "index.html#what-i-do",
-    "href": "index.html#what-i-do",
-    "title": "Jack Davison",
-    "section": "What I do",
-    "text": "What I do\n\n\nR package development I maintain {openair}, {openairmaps}, {worldmet} and {deweather}, and led the move of {openair} from lattice to ggplot2 in version 3.0. I also wrote {ukaq}, {euroaq} and {leaf.magic}, and I’ve had features merged into open source projects like {leaflet}, {dygraphs} and {prismatic}.\nR · Git & GitHub · devtools · pkgdown · CRAN releases\nReproducible reporting Quarto reports that turn raw data into a polished output, whether ‘dynamic’ HTML dashboards or ‘static’ Typst-powered PDFs.\nQuarto · R Markdown · Typst\nData visualisation Static and interactive graphics with ggplot2, plotnine, leaflet and gt. Runner-up and honourable mention in Posit Table and Data Visualisation Contests.\nR · Python\nShiny apps Dashboards and internal tools for clients and colleagues.\nShiny for R · bslib\nTeaching Posit Certified Tidyverse Instructor. I’ve designed workshops for and taught data analysis to learners from Defra, the Environment Agency, UKHSA, CASANZ, and the University of Gibraltar.\nR · tidyverse"
-  },
-  {
-    "objectID": "index.html#selected-work",
-    "href": "index.html#selected-work",
-    "title": "Jack Davison",
-    "section": "Selected work",
-    "text": "Selected work\n\n\n\n\n\n\n\n\n\n\n{openair}\n\n\n\nSoftware\n\n\n\nThe long-standing R toolkit for air quality analysis. Core maintainer; led openair 3.0, moving every plot from lattice to ggplot2.\n\n\n\n\n\n\n\n\n\n\n\n\n{openairmaps}\n\n\n\nSoftware\n\n\n\nLead developer. Combines openair’s analysis with interactive leaflet maps, most notably putting bivariate polar plots on maps for source triangulation.\n\n\n\n\n\n\n\n\n\n\n\n\n{leaf.magic}\n\n\n\nSoftware\n\n\n\nAuthor. Builds customisable leaflet markers from modern icon libraries (Font Awesome, Bootstrap, Lucide, Ionicons) in any colour and size, with matching legends.\n\n\n\n\n\n\n\n\n\n\n\n\nUK AIR Local Air Quality Dashboard\n\n\n\nApps\n\n\n\nA public Shiny dashboard for Defra. Enter a postcode to see local monitoring, compliance and council action plans for any UK local authority.\n\n\n\n\n\n\n\n\n\n\n\n\nYouGov Visualisations in Python\n\n\n\nData viz\n\n\n\nPosit plotnine Contest 2025 entry: one-to-one recreations of YouGov political favourability graphics in Python with plotnine.\n\n\n\n\n\n\n\n\n\n\n\n\nTabulating DuBois\n\n\n\nData viz\n\n\n\nRunner-up, Posit Table Contest 2022. Eight {gt} tables recreating the style and spirit of W.E.B. DuBois’ data visualisations.\n\n\n\n\n\nNo matching items\n\nSee all work →"
-  },
-  {
-    "objectID": "index.html#experience",
-    "href": "index.html#experience",
-    "title": "Jack Davison",
-    "section": "Experience",
-    "text": "Experience\n\n2026 – today\n\nSenior Data Analyst & Consultant, WSP\n\n\n\n2023 – 2026\n\nSenior Data Analyst & Consultant, Ricardo\n\n\n\n2022 – 2023\n\nAir Quality Measurements Data Analyst, Ricardo\n\n\n\n2018 – 2022\n\nPhD, Atmospheric Chemistry, University of York\nWolfson Atmospheric Chemistry Laboratories. Thesis: New Approaches for Understanding Vehicle Emissions Using Remote Sensing. Kathleen Mary Stott Prize, 2021."
-  },
-  {
     "objectID": "work.html",
     "href": "work.html",
     "title": "Work",
@@ -68,5 +40,33 @@
     "title": "Work",
     "section": "Publications",
     "text": "Publications\nPeer-reviewed research from my PhD and since, on vehicle emissions and atmospheric measurement. My ORCID iD is 0000-0003-2653-6615.\n\n\nWilson, S., Farren, N. J., Rose, R. A., Wilde, S. E., Davison, J., Wareham, J. V., Lee, J. D., & Carslaw, D. C. (2023). The impact on passenger car emissions associated with the promotion and demise of diesel fuel. Environment International, 182, 108330. https://doi.org/10.1016/j.envint.2023.108330\n\n\nDavison, J. (2022). New approaches for understanding vehicle emissions using remote sensing [PhD thesis, University of York]. https://etheses.whiterose.ac.uk/31313/\n\n\nDavison, J., Rose, R. A., Farren, N. J., Wagner, R. L., Wilde, S. E., Wareham, J. V., & Carslaw, D. C. (2022). Gasoline and diesel passenger car emissions deterioration using on-road emission measurements and measured mileage. Atmospheric Environment: X, 14, 100162. https://doi.org/10.1016/j.aeaoa.2022.100162\n\n\nDavison, J., Rose, R. A., Farren, N. J., Wagner, R. L., Murrells, T. P., & Carslaw, D. C. (2021). Verification of a national emission inventory and influence of on-road vehicle manufacturer-level emissions. Environmental Science & Technology, 55(8), 4452–4461. https://doi.org/10.1021/acs.est.0c08363\n\n\nFarren, N. J., Davison, J., Rose, R. A., Wagner, R. L., & Carslaw, D. C. (2021). Characterisation of ammonia emissions from gasoline and gasoline hybrid passenger cars. Atmospheric Environment: X, 11, 100117. https://doi.org/10.1016/j.aeaoa.2021.100117\n\n\nWagner, R. L., Farren, N. J., Davison, J., Young, S., Hopkins, J. R., Lewis, A. C., Carslaw, D. C., & Shaw, M. D. (2021). Application of a mobile laboratory using a selected-ion flow-tube mass spectrometer (SIFT-MS) for characterisation of volatile organic compounds and atmospheric trace gases. Atmospheric Measurement Techniques, 14(9), 6083–6100. https://doi.org/10.5194/amt-14-6083-2021\n\n\nDavison, J., Bernard, Y., Borken-Kleefeld, J., Farren, N. J., Hausberger, S., Sjödin, Å., Tate, J. E., Vaughan, A. R., & Carslaw, D. C. (2020). Distance-based emission factors from vehicle emission remote sensing measurements. Science of The Total Environment, 739, 139688. https://doi.org/10.1016/j.scitotenv.2020.139688\n\n\nFarren, N. J., Davison, J., Rose, R. A., Wagner, R. L., & Carslaw, D. C. (2020). Underestimated ammonia emissions from road vehicles. Environmental Science & Technology, 54(24), 15689–15697. https://doi.org/10.1021/acs.est.0c05839\n\n\nGrange, S. K., Farren, N. J., Vaughan, A. R., Davison, J., & Carslaw, D. C. (2020). Post-dieselgate: Evidence of NOx emission reductions using on-road remote sensing. Environmental Science & Technology Letters, 7(6), 382–387. https://doi.org/10.1021/acs.estlett.0c00188"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jack Davison",
+    "section": "",
+    "text": "Jack Davison\n\n\nData specialist, open-source developer and technical educator.\n\n\nSenior Data Analyst & Consultant at WSP. PhD, University of York.\n\n\nGet in touch about data, R development or training.\n\n\nGitHub LinkedIn Bluesky\nAll-time downloads from Posit’s CRAN mirror since 2012, as of December 2026. Other mirrors aren’t counted, so real totals are higher."
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Jack Davison",
+    "section": "What I do",
+    "text": "What I do\n\n\nR package development I maintain {openair}, {openairmaps}, {worldmet} and {deweather}, and led the move of {openair} from lattice to ggplot2 in version 3.0. I also wrote {ukaq}, {euroaq} and {leaf.magic}, and I’ve had features merged into open source projects like {leaflet}, {dygraphs} and {prismatic}.\nR · Git & GitHub · devtools · pkgdown · CRAN releases\nReproducible reporting Quarto reports that turn raw data into a polished output, whether ‘dynamic’ HTML dashboards or ‘static’ Typst-powered PDFs.\nQuarto · R Markdown · Typst\nData visualisation Static and interactive graphics with ggplot2, plotnine, leaflet and gt. Runner-up and honourable mention in Posit Table and Data Visualisation Contests.\nR · Python\nShiny apps Dashboards and internal tools for clients and colleagues.\nShiny for R · bslib\nTeaching Posit Certified Tidyverse Instructor. I’ve designed workshops for and taught data analysis to learners from Defra, the Environment Agency, UKHSA, CASANZ, and the University of Gibraltar.\nR · tidyverse"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Jack Davison",
+    "section": "Selected work",
+    "text": "Selected work\n\n\n\n\n\n\n\n\n\n\n{openair}\n\n\n\nSoftware\n\n\n\nThe long-standing R toolkit for air quality analysis. Core maintainer; led openair 3.0, moving every plot from lattice to ggplot2.\n\n\n\n\n\n\n\n\n\n\n\n\n{openairmaps}\n\n\n\nSoftware\n\n\n\nLead developer. Combines openair’s analysis with interactive leaflet maps, most notably putting bivariate polar plots on maps for source triangulation.\n\n\n\n\n\n\n\n\n\n\n\n\n{leaf.magic}\n\n\n\nSoftware\n\n\n\nAuthor. Builds customisable leaflet markers from modern icon libraries (Font Awesome, Bootstrap, Lucide, Ionicons) in any colour and size, with matching legends.\n\n\n\n\n\n\n\n\n\n\n\n\nUK AIR Local Air Quality Dashboard\n\n\n\nApps\n\n\n\nA public Shiny dashboard for Defra. Enter a postcode to see local monitoring, compliance and council action plans for any UK local authority.\n\n\n\n\n\n\n\n\n\n\n\n\nYouGov Visualisations in Python\n\n\n\nData viz\n\n\n\nPosit plotnine Contest 2025 entry: one-to-one recreations of YouGov political favourability graphics in Python with plotnine.\n\n\n\n\n\n\n\n\n\n\n\n\nTabulating DuBois\n\n\n\nData viz\n\n\n\nRunner-up, Posit Table Contest 2022. Eight {gt} tables recreating the style and spirit of W.E.B. DuBois’ data visualisations.\n\n\n\n\n\nNo matching items\n\nSee all work →"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Jack Davison",
+    "section": "Experience",
+    "text": "Experience\n\n2026 – today\n\nSenior Data Analyst & Consultant, WSP\n\n\n\n2023 – 2026\n\nSenior Data Analyst & Consultant, Ricardo\n\n\n\n2022 – 2023\n\nAir Quality Measurements Data Analyst, Ricardo\n\n\n\n2018 – 2022\n\nPhD, Atmospheric Chemistry, University of York\nWolfson Atmospheric Chemistry Laboratories. Thesis: New Approaches for Understanding Vehicle Emissions Using Remote Sensing. Kathleen Mary Stott Prize, 2021."
   }
 ]
